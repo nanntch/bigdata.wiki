@@ -1,13 +1,16 @@
 ```16 AUG 2017
 @hadoop-docker << อยู่ในdocker
-sudo docker images ดูชื่ออิมเมจ
-sudo docker ps มีอะไรรันอยู่บ้าง process
+### sudo docker images 
+ดูชื่ออิมเมจ ว่าเราเคยทำอะไรไปบ้าง commit อะไรไว้
+### sudo docker ps 
+มีอะไรรันอยู่บ้าง process
+
 gfs (Google file system)
 HD (Hadoop distributed File System) เก็บแบบกระจาย
 HBase 
 Run = Start
 
-**HDFS = Disk สร้างโฟลเดอร์ อัพโหลด**
+# HDFS = Disk สร้างโฟลเดอร์ อัพโหลด
 เพราะมันจะต้องเก็บอย่างน้อยสามที่ ไปเก็บไว้ที่อื่น สมมติเซฟเวอร์1เครื่องเจ๊ง มันยังทำงานต่อได้ ถ้าเราโยนไฟล์เข้าไปมันจะ copy อีก2 ที่
 replicated = copy (ต้องไว้คนละเครื่องด้วย)
 แบ่งเป็น Block 64 MB def. 
