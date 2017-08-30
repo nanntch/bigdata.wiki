@@ -1,4 +1,4 @@
-`16 AUG 2017
+```16 AUG 2017
 @hadoop-docker << อยู่ในdocker
 sudo docker images ดูชื่ออิมเมจ
 sudo docker ps มีอะไรรันอยู่บ้าง process
@@ -88,4 +88,4 @@ create ‘tableName’, ’colFamily คอลัมแฟมิลี่’
 ? @quickstart
 >>> WORK <<<
 hbase shell
-ได้เลย`
+ได้เลย```
