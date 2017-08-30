@@ -1,4 +1,4 @@
-#WEEK04 
+#WEEK04 # 
 
 ```
 post_it_it_post@hadoop-docker:~$ sudo docker images
