@@ -131,3 +131,8 @@ MByte 10^3 --> GByte 10^6--> TeraByte 10^9--> PetaByte 10^12
 - เข้าใจ Business process
 ![](https://indico.io/blog/wp-content/uploads/2015/06/data-scientist-venn-diagram.jpg)
 
+# BIG DATA
+ข้อมูลที่มีปริมาณมหาศาล และมีคุณสมบัติ 3 อย่าง 
+- เยอะ
+- หลากหลาย
+- ท่วมท้น (ข้อมูลไหลเข้ามาเรื่อย ๆ )
