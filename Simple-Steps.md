@@ -23,3 +23,8 @@ attach image -> sudo docker exec -it <<CONTAINER ID>>
 
 7. Commit -> sudo docker commit <<CONTAINER ID>> cloudera/quickstart
 ```
+
+[สรุป 1](https://l.facebook.com/l.php?u=https%3A%2F%2Fdocs.google.com%2Fdocument%2Fd%2F1nvmt3_fCq4U5Q-5w6X8cLqGucxWADDCk6ulQIscWEhE&h=ATMXaSDFzYEi7UJYfAKn9LajfUoW6AlmjN4P03wlSlGFWklwKOdfKGRk3y5HyjdDaW0n8SX6fJYe-13IhfiodHl6jFdRRAy_hvVyYF1jsYnsUDvdQG9oOCkxeYvhok1hVYXEZkaoNDGXsQ)
+
+[สรุป 2](https://l.facebook.com/l.php?u=https%3A%2F%2Fdocs.google.com%2Fdocument%2Fd%2F12nA8lnA7hM1q-eivrw0pdnJ4yae2px-qxoiMZgkOWgQ%2Fedit%3Fusp%3Dsharing&h=ATMXaSDFzYEi7UJYfAKn9LajfUoW6AlmjN4P03wlSlGFWklwKOdfKGRk3y5HyjdDaW0n8SX6fJYe-13IhfiodHl6jFdRRAy_hvVyYF1jsYnsUDvdQG9oOCkxeYvhok1hVYXEZkaoNDGXsQ)
+
