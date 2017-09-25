@@ -59,10 +59,12 @@ LOCATION '/user/notroot/external_table';
 CREATE EXTERNAL TABLE weblogTest(host STRING, time STRING, method STRING, object STRING, size STRING )ROW FORMAT SERDE 'org.apache.hadoop.hive.contrib.serde2.RegexSerDe' WITH SERDEPROPERTIES ("input.regex" = "([^\\s]+) - - \\[(.+)\\] \"([^\\s]+) (/[^\\s]*) HTTP/[^\\s]+\" [^\\s]+ ([0-9]+)") STORED AS TextFile LOCATION "/user/cloudera/weblog"
 ```
 
-```Dropping External Table using Hive:-
+```
+Dropping External Table using Hive:-
 Hive will delete metadata from meta-store
 Hive will NOT delete the HDFS file
-You need to manually delete the HDFS file```
+You need to manually delete the HDFS file
+```
 
 ### LAB
 **Loading Data using Hive**
