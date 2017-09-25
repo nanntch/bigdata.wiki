@@ -13,7 +13,7 @@
 5. Run image -> sudo docker run –hostname=<<image name>> ..
    >@quickstart
 or
-attach image -> sudo docker exec -it <<CONTAINER ID>>
+attach image -> sudo docker exec -it <<CONTAINER ID>> 
    >@quickstart
 
    >>> WORK <<<
@@ -21,5 +21,5 @@ attach image -> sudo docker exec -it <<CONTAINER ID>>
 6. Exit(kill) -> exit / 
    Exit(unkill) -> Ctrl-P + Ctrl-Q
 
-7. Commit -> sudo docker commit <<CONTAINER ID>>
+7. Commit -> sudo docker commit <<CONTAINER ID>> cloudera/quickstart
 ```
