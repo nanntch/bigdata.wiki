@@ -55,7 +55,7 @@ CREATE EXTERNAL TABLE external_Table (dummy STRING)
 LOCATION '/user/notroot/external_table';
 ```
 
-```
+```java
 CREATE EXTERNAL TABLE weblogTest(host STRING, time STRING, method STRING, object STRING, size STRING )ROW FORMAT SERDE 'org.apache.hadoop.hive.contrib.serde2.RegexSerDe' WITH SERDEPROPERTIES ("input.regex" = "([^\\s]+) - - \\[(.+)\\] \"([^\\s]+) (/[^\\s]*) HTTP/[^\\s]+\" [^\\s]+ ([0-9]+)") STORED AS TextFile LOCATION "/user/cloudera/weblog"
 ```
 
@@ -94,5 +94,5 @@ hive> describe test_tbl;
 hive> drop table test_tbl;
 ```
 
-**for run**
+**for run**<br>
 ```hadoop jar wordcount.jar.2 org.myorg.WordCount /user/cloudera/input/pg2600.txt /user/cloudera/output/wordcount2```
