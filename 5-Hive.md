@@ -98,3 +98,5 @@ hive> drop table test_tbl;
 
 **for run**<br>
 ```hadoop jar wordcount.jar.2 org.myorg.WordCount /user/cloudera/input/pg2600.txt /user/cloudera/output/wordcount2```
+
+[SQL Tutorial](https://www.w3schools.com/sql/sql_orderby.asp)
