@@ -27,7 +27,7 @@ attach image -> sudo docker exec -it <<CONTAINER ID>>
 
 9. Sudo apt -get //update version sudo
 
-10. 
+10. Sudo docker rmi -f <image id> //ลบ image ที่ไม่ได้ใช้
 ```
 
 [สรุป 1](https://l.facebook.com/l.php?u=https%3A%2F%2Fdocs.google.com%2Fdocument%2Fd%2F1nvmt3_fCq4U5Q-5w6X8cLqGucxWADDCk6ulQIscWEhE&h=ATMXaSDFzYEi7UJYfAKn9LajfUoW6AlmjN4P03wlSlGFWklwKOdfKGRk3y5HyjdDaW0n8SX6fJYe-13IhfiodHl6jFdRRAy_hvVyYF1jsYnsUDvdQG9oOCkxeYvhok1hVYXEZkaoNDGXsQ)
